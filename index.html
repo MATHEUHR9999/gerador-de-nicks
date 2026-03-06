@@ -1,0 +1,244 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 12.0px 'Apple Color Emoji'; font-kerning: none}
+    span.s3 {font: 12.0px 'Songti SC'; font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="pt-BR"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;title&gt;Gerador de Nicks para Jogos | Roblox, Free Fire e Fortnite&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;meta name="description" content="Gerador de nicks gratuito para jogos. Crie nomes para Roblox, Free Fire, Fortnite, Valorant e outros jogos online."&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">:root{</span></p>
+<p class="p1"><span class="s1">--primary:#00ff88;</span></p>
+<p class="p1"><span class="s1">--bg:#121214;</span></p>
+<p class="p1"><span class="s1">--card:#19191e;</span></p>
+<p class="p1"><span class="s1">--text:#ffffff;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">body{</span></p>
+<p class="p1"><span class="s1">background:var(--bg);</span></p>
+<p class="p1"><span class="s1">color:var(--text);</span></p>
+<p class="p1"><span class="s1">font-family:Segoe UI,Arial,sans-serif;</span></p>
+<p class="p1"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1">flex-direction:column;</span></p>
+<p class="p1"><span class="s1">align-items:center;</span></p>
+<p class="p1"><span class="s1">padding:20px;</span></p>
+<p class="p1"><span class="s1">margin:0;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.container{</span></p>
+<p class="p1"><span class="s1">max-width:550px;</span></p>
+<p class="p1"><span class="s1">width:100%;</span></p>
+<p class="p1"><span class="s1">background:var(--card);</span></p>
+<p class="p1"><span class="s1">padding:30px;</span></p>
+<p class="p1"><span class="s1">border-radius:12px;</span></p>
+<p class="p1"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1">box-shadow:0 8px 24px rgba(0,0,0,0.5);</span></p>
+<p class="p1"><span class="s1">border:1px solid #29292e;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">h1{</span></p>
+<p class="p1"><span class="s1">color:var(--primary);</span></p>
+<p class="p1"><span class="s1">margin-bottom:5px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.desc{</span></p>
+<p class="p1"><span class="s1">color:#8a8a8e;</span></p>
+<p class="p1"><span class="s1">margin-bottom:25px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-grid{</span></p>
+<p class="p1"><span class="s1">display:grid;</span></p>
+<p class="p1"><span class="s1">grid-template-columns:1fr 1fr;</span></p>
+<p class="p1"><span class="s1">gap:10px;</span></p>
+<p class="p1"><span class="s1">margin-bottom:20px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">button{</span></p>
+<p class="p1"><span class="s1">padding:14px;</span></p>
+<p class="p1"><span class="s1">border:none;</span></p>
+<p class="p1"><span class="s1">border-radius:8px;</span></p>
+<p class="p1"><span class="s1">background:#29292e;</span></p>
+<p class="p1"><span class="s1">color:white;</span></p>
+<p class="p1"><span class="s1">font-weight:bold;</span></p>
+<p class="p1"><span class="s1">cursor:pointer;</span></p>
+<p class="p1"><span class="s1">transition:0.2s;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">button:hover{</span></p>
+<p class="p1"><span class="s1">background:var(--primary);</span></p>
+<p class="p1"><span class="s1">color:black;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.copy-btn{</span></p>
+<p class="p1"><span class="s1">background:#333;</span></p>
+<p class="p1"><span class="s1">width:100%;</span></p>
+<p class="p1"><span class="s1">margin-top:10px;</span></p>
+<p class="p1"><span class="s1">border:1px solid var(--primary);</span></p>
+<p class="p1"><span class="s1">color:var(--primary);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.copy-btn:hover{</span></p>
+<p class="p1"><span class="s1">background:var(--primary);</span></p>
+<p class="p1"><span class="s1">color:black;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">#resultado{</span></p>
+<p class="p1"><span class="s1">background:#09090b;</span></p>
+<p class="p1"><span class="s1">padding:20px;</span></p>
+<p class="p1"><span class="s1">border-radius:8px;</span></p>
+<p class="p1"><span class="s1">margin:20px 0;</span></p>
+<p class="p1"><span class="s1">min-height:110px;</span></p>
+<p class="p1"><span class="s1">border:1px dashed #333;</span></p>
+<p class="p1"><span class="s1">font-size:1.2rem;</span></p>
+<p class="p1"><span class="s1">color:var(--primary);</span></p>
+<p class="p1"><span class="s1">line-height:1.6;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.seo-text{</span></p>
+<p class="p1"><span class="s1">max-width:550px;</span></p>
+<p class="p1"><span class="s1">margin-top:30px;</span></p>
+<p class="p1"><span class="s1">text-align:left;</span></p>
+<p class="p1"><span class="s1">color:#8a8a8e;</span></p>
+<p class="p1"><span class="s1">font-size:0.9rem;</span></p>
+<p class="p1"><span class="s1">line-height:1.6;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">footer{</span></p>
+<p class="p1"><span class="s1">margin-top:40px;</span></p>
+<p class="p1"><span class="s1">color:#444;</span></p>
+<p class="p1"><span class="s1">font-size:0.8rem;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="container"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h1&gt;</span><span class="s2">🎮</span><span class="s1"> Gerador de Nicks&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1">&lt;p class="desc"&gt;Crie nomes épicos para seus jogos favoritos&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="btn-grid"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="gerar('gamer')"&gt;Estilo Gamer&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="gerar('curto')"&gt;Nick Curto&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="gerar('simbolo')"&gt;Com Símbolos&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="gerar('engracado')"&gt;Engraçado&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="gerar('anime')" style="grid-column: span 2;"&gt;Estilo Anime&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="resultado"&gt;</span></p>
+<p class="p1"><span class="s1">Escolha uma categoria acima!</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button class="copy-btn" onclick="copiar()"&gt;</span></p>
+<p class="p1"><span class="s2">📋</span><span class="s1"> Copiar Lista de Nicks</span></p>
+<p class="p1"><span class="s1">&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;section class="seo-text"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Como escolher um bom nick?&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;</span></p>
+<p class="p1"><span class="s1">Um bom nome de usuário precisa ser fácil de lembrar e único.</span></p>
+<p class="p1"><span class="s1">Use nosso gerador para criar ideias de nicks para:</span></p>
+<p class="p1"><span class="s1">&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;ul&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;Roblox&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;Free Fire&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;Fortnite&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;Valorant&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;Minecraft&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;li&gt;League of Legends&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/ul&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;footer&gt;</span></p>
+<p class="p1"><span class="s1">© 2026 - Gerador de Nicks Online</span></p>
+<p class="p1"><span class="s1">&lt;/footer&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">const bases={</span></p>
+<p class="p1"><span class="s1">prefixos:["Shadow","Dark","Ultra","Mega","Cyber","Ghost","Night","Pixel","Vortex","Titan"],</span></p>
+<p class="p1"><span class="s1">nomes:["Ninja","Wolf","Dragon","Hunter","Storm","Blaze","Sniper","Knight","Striker","Rebel"],</span></p>
+<p class="p1"><span class="s1">sufixos:["X","Pro","99","BR","YT","Z","HD","Alpha","Omega"],</span></p>
+<p class="p1"><span class="s1">curtos:["Zex","Kiro","Vex","Ryu","Nox","Zyro","Kyn","Drax","Zen","Voz"],</span></p>
+<p class="p1"><span class="s1">simbolo:["</span><span class="s3">ツ</span><span class="s1">Shadow","</span><span class="s3">乂</span><span class="s1">Ninja","</span><span class="s3">★</span><span class="s1">Ghost","</span><span class="s2">⚡</span><span class="s1">Storm","</span><span class="s3">么</span><span class="s1">Dark","</span><span class="s3">『</span><span class="s1">X</span><span class="s3">』</span><span class="s1">","</span><span class="s2">⚡</span><span class="s1">Blaze"],</span></p>
+<p class="p1"><span class="s1">engracado:["BatataPro","FrangoNinja","LagSupremo","DormindoPro","NoobMaster","PaoComOvo"],</span></p>
+<p class="p1"><span class="s1">anime:["AkiraX","UchihaPro","SaitamaX","NekoShadow","ShinobiBR","GokuGamer","ZoroVrau"]</span></p>
+<p class="p1"><span class="s1">};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function gerar(tipo){</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">let lista="";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">for(let i=0;i&lt;5;i++){</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">let nick="";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">if(tipo==="gamer"){</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">nick=</span></p>
+<p class="p1"><span class="s1">bases.prefixos[Math.floor(Math.random()*bases.prefixos.length)]+</span></p>
+<p class="p1"><span class="s1">bases.nomes[Math.floor(Math.random()*bases.nomes.length)]+</span></p>
+<p class="p1"><span class="s1">bases.sufixos[Math.floor(Math.random()*bases.sufixos.length)];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}else{</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">nick=bases[tipo][Math.floor(Math.random()*bases[tipo].length)];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">lista+=nick+"&lt;br&gt;";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">document.getElementById("resultado").innerHTML=lista;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function copiar(){</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">let txt=document.getElementById("resultado").innerText;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">if(txt.includes("Escolha")) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">navigator.clipboard.writeText(txt);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">alert("Nicks copiados!");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
